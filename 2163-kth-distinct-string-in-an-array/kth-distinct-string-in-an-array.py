@@ -1,5 +1,5 @@
 class Solution:
-    def kthDistinct(self, arr: List[str], k: int) -> str:
+    def kthDistinct(self, arr: list[str], k: int) -> str:
         freq = {}
         for i in arr:
             freq[i] = freq.get(i, 0) + 1
